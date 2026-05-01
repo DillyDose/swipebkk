@@ -1,0 +1,202 @@
+[
+  {
+    "id": "F016",
+    "name": "Kuay Jab Mr. Joe",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F016.jpg",
+    "description": "A legendary Michelin Bib Gourmand roll noodle shop on Thanon Chan, open for over 50 years. Famous for crispy pork and flavorful pork innards broth with strong black pepper.",
+    "tags": ["Local Food", "Street Food", "Noodle", "Michelin", "Budget"],
+    "google_map_url": "https://maps.app.goo.gl/uzu3tZJxRApSnu286"
+  },
+  {
+    "id": "F017",
+    "name": "25 Degrees Bangkok",
+    "type": "Food",
+    "category": "Casual Dining",
+    "image_filename": "F017.jpg",
+    "description": "An iconic American-style burger bar in Sathorn, known for thick juicy patties on brioche buns. A long-standing Bangkok favorite with a retro diner vibe.",
+    "tags": ["Burger", "American", "Casual Dining", "Date Night", "Western"],
+    "google_map_url": "https://maps.app.goo.gl/oUGqnFhkJ5sUSRJe6"
+  },
+  {
+    "id": "F018",
+    "name": "Tuang Dim Sum",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F018.jpg",
+    "description": "A beloved old-school dim sum shop on Charoen Krung, famous for thin-skinned har gao, juicy shrimp shumai, and crispy taro puffs. Opens early morning.",
+    "tags": ["Dim Sum", "Chinese", "Street Food", "Breakfast", "Local Favorite"],
+    "google_map_url": "https://maps.app.goo.gl/zG23iM4BwJBpTub29"
+  },
+  {
+    "id": "F019",
+    "name": "Moo Krob Nai Sai",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F019.jpg",
+    "description": "A well-known crispy pork shop in Pracha Chuen area serving authentic Thai-Chinese style crispy pork belly with rice. Simple, satisfying, and budget-friendly.",
+    "tags": ["Street Food", "Crispy Pork", "Thai-Chinese", "Budget", "Local"],
+    "google_map_url": "https://maps.app.goo.gl/ULEBrQJL3d9xF8dK8"
+  },
+  {
+    "id": "F020",
+    "name": "Khao Tom Pla Kimpo",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F020.jpg",
+    "description": "A traditional Thai rice porridge shop specializing in fish congee with silky smooth broth, fish balls, and tofu. A comforting late-night or early morning meal.",
+    "tags": ["Congee", "Thai", "Street Food", "Comfort Food", "Late Night"],
+    "google_map_url": "https://maps.app.goo.gl/MFMatu46jvM4UPys5"
+  },
+  {
+    "id": "F021",
+    "name": "Heng Chun Seng",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F021.jpg",
+    "description": "A classic Thai-Chinese hot pot restaurant serving old-style charcoal steamboat with assorted offal, meatballs, and greens. Authentic old Bangkok dining experience.",
+    "tags": ["Hot Pot", "Thai-Chinese", "Steamboat", "Local", "Authentic"],
+    "google_map_url": "https://maps.app.goo.gl/crvrgRTTMebxfW2TA"
+  },
+  {
+    "id": "F022",
+    "name": "Kai Thot Che Ki Soi Polo",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F022.jpg",
+    "description": "A legendary Polo area restaurant famous for golden crispy fried chicken paired with papaya salad and spicy Isaan dishes. A must-try Bangkok street food institution.",
+    "tags": ["Fried Chicken", "Isaan Food", "Street Food", "Local Favorite", "Spicy"],
+    "google_map_url": "https://maps.app.goo.gl/cmaJnuxjRRWLfa5B8"
+  },
+  {
+    "id": "F023",
+    "name": "Placeholder Food 1",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F023.jpg",
+    "description": "Team will replace this entry with a real Bangkok food spot.",
+    "tags": ["Street Food", "Local"],
+    "google_map_url": ""
+  },
+  {
+    "id": "F024",
+    "name": "Placeholder Food 2",
+    "type": "Food",
+    "category": "Casual Dining",
+    "image_filename": "F024.jpg",
+    "description": "Team will replace this entry with a real Bangkok food spot.",
+    "tags": ["Casual Dining", "Local"],
+    "google_map_url": ""
+  },
+  {
+    "id": "F025",
+    "name": "Placeholder Food 3",
+    "type": "Food",
+    "category": "Street Food",
+    "image_filename": "F025.jpg",
+    "description": "Team will replace this entry with a real Bangkok food spot.",
+    "tags": ["Street Food", "Local"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A016",
+    "name": "SEA LIFE Bangkok Ocean World",
+    "type": "Attraction",
+    "category": "Aquarium",
+    "image_filename": "A016.jpg",
+    "description": "Bangkok's largest indoor aquarium located inside Siam Paragon. Features underwater tunnels, shark tanks, penguin zones, and interactive marine exhibits. Perfect for families and couples.",
+    "tags": ["Family", "Indoor", "Aquarium", "Kids", "Siam", "Rainy Day", "Couples"],
+    "google_map_url": "https://maps.app.goo.gl/UBYVHUgo2Cxzc6gL6"
+  },
+  {
+    "id": "A017",
+    "name": "Asiatique The Riverfront",
+    "type": "Attraction",
+    "category": "Night Market",
+    "image_filename": "A017.jpg",
+    "description": "A large open-air riverside night market and entertainment complex on the Chao Phraya River. Features shopping, dining, live shows, and a giant Ferris wheel. Best visited at night.",
+    "tags": ["Night Market", "Riverside", "Shopping", "Entertainment", "Instagram", "Nightlife", "Couples"],
+    "google_map_url": "https://maps.app.goo.gl/cCrHysQZnQ3NaokW6"
+  },
+  {
+    "id": "A018",
+    "name": "Klong Bang Luang Floating Market",
+    "type": "Attraction",
+    "category": "Canal & Market",
+    "image_filename": "A018.jpg",
+    "description": "A hidden old Bangkok canal community famous for traditional long-tail boat rides, local art galleries, and a peaceful glimpse into vintage Bangkok life.",
+    "tags": ["Hidden Gem", "Canal", "Boat Ride", "Local Culture", "Art", "Slow Travel", "Off the Beaten Path"],
+    "google_map_url": "https://maps.app.goo.gl/tUQoxW6bAiFnxJbu8"
+  },
+  {
+    "id": "A019",
+    "name": "Museum Siam",
+    "type": "Attraction",
+    "category": "Museum & Gallery",
+    "image_filename": "A019.jpg",
+    "description": "An interactive museum exploring Thai identity through engaging exhibits. Air-conditioned, photogenic, and great for a relaxed cultural afternoon in the old town.",
+    "tags": ["Museum", "Culture", "Indoor", "Air-Con", "Photogenic", "Educational"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A020",
+    "name": "Lumphini Park",
+    "type": "Attraction",
+    "category": "Park",
+    "image_filename": "A020.jpg",
+    "description": "A massive green park in central Bangkok, perfect for morning jogs, paddle boats, and people watching. A local favorite for escaping city heat.",
+    "tags": ["Park", "Outdoor", "Green Space", "Free", "Locals", "Morning"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A021",
+    "name": "Wat Pho",
+    "type": "Attraction",
+    "category": "Temple & Palace",
+    "image_filename": "A021.jpg",
+    "description": "Home of the iconic Reclining Buddha, this historic temple complex is one of Bangkok's most stunning cultural landmarks and a spiritual must-visit.",
+    "tags": ["Temple", "History", "Spiritual", "Iconic", "Old Town", "Photogenic"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A022",
+    "name": "Talat Noi",
+    "type": "Attraction",
+    "category": "Street & Neighborhood",
+    "image_filename": "A022.jpg",
+    "description": "A vintage neighborhood near the river with colorful street art, old garages, hidden cafes, and Instagrammable corners around every alley.",
+    "tags": ["Street Art", "Neighborhood", "Cafe", "Instagram", "Walking", "Hidden Gem"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A023",
+    "name": "Placeholder Attraction 1",
+    "type": "Attraction",
+    "category": "Riverside & Transport Hub",
+    "image_filename": "A023.jpg",
+    "description": "Team will replace this entry with a real Bangkok attraction.",
+    "tags": ["Riverside", "Local"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A024",
+    "name": "Placeholder Attraction 2",
+    "type": "Attraction",
+    "category": "Local Market",
+    "image_filename": "A024.jpg",
+    "description": "Team will replace this entry with a real Bangkok attraction.",
+    "tags": ["Market", "Local"],
+    "google_map_url": ""
+  },
+  {
+    "id": "A025",
+    "name": "Placeholder Attraction 3",
+    "type": "Attraction",
+    "category": "Creative District",
+    "image_filename": "A025.jpg",
+    "description": "Team will replace this entry with a real Bangkok attraction.",
+    "tags": ["Creative", "Local"],
+    "google_map_url": ""
+  }
+]
